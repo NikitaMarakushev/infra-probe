@@ -1,0 +1,7 @@
+[
+  {"name": "PostgreSQL", "type": "tcp", "addr": "localhost:5432"},
+  {"name": "Redis", "type": "tcp", "addr": "localhost:6379"},
+  {"name": "Kafka", "type": "tcp", "addr": "localhost:9092"},
+  {"name": "Wallet API", "type": "http", "addr": "http://localhost:8080/actuator/health"},
+  {"name": "Prometheus", "type": "http", "addr": "http://localhost:9090/-/healthy"}
+]
